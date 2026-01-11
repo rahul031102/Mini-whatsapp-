@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Webpage Title</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>EDIT/UPDATE YOUR POST CONTENTS</h1>
+    <div>
+      <form method="POST" action="/chats/<%=chat._id%>?_method=PATCH">
+	<h1>THIS MESSAGE WAS SENT BY <%=chat.from%> </h1>
+	<h1>THIS MESSAGE WAS SENT TO <%=chat.to%> </h1>
+        message:<textarea  name="msg"><%=chat.msg%></textarea>
+
+        <button>submit</button>        
+      </form>
+        </div>
+    <script src="script.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Webpage Title</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>READ YOUR POST CONTENTS</h1>
+    <div>
+     <!--  <form method="POST" action="/chats/<%=chat._id%>?>-->
+	<div>
+        <h1>THIS MESSAGE WAS SENT BY <%=chat.from%> </h>
+        <h1>THIS MESSAGE WAS SENT TO <%=chat.to%> </h1>
+        <h1>message :<%=chat.msg%></h1> 
+	<button><a href="http://localhost:8080/chats">go back</a></button>
+      
+        </div>
+    <script src="script.js"></script>
+</body>
+</html>

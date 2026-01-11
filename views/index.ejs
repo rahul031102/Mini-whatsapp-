@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Page Title</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Your visible content goes here -->
+    <h1>WHATSAPP</h1>
+    <% for(let chat of chats) { %>
+        <div>
+	<h1>This message is sent by:<%=chat.from%></h1>
+	<h1>This message is for:<%=chat.to%></h1>
+	<h1>This message is:<%=chat.msg%></h1>
+	<%= chat.created.toString().split(" ") [4] %> <br>
+
+<%= chat.created.toString().split(" ").slice(0, 4).join(" ") %> <br>
+	</div><br><br><br>
+      <button> <a  href="/chats/<%=chat._id%>/edit">  update message</a></button>
+             <form method="POST" action="/chats/<%= chat._id %>?_method=DELETE">
+
+        <button type=submit>DELETE POST</button>
+        </form>
+     <button> <a  href="/chats/<%=chat._id%>/read">open your message</a></button>   
+     <%}%>
+<button>  <a href="/chats/new">create new post</a></button>
+    <script src="index.js"></script>
+</body>
+</html>
+
